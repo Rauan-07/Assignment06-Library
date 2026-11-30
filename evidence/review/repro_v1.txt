@@ -1,0 +1,19 @@
+F1 isValidEmail(<img ...>@uni.example.edu)           true
+F2 load("{broken json")                              THROWS SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+F2 load('{"books":7}')                               returns books=7 reservations=undefined
+   ...then reserve()                                 THROWS TypeError: state.books.find is not a function
+F3 days "3"                                          OK
+F3 days "3.0"                                        OK
+F3 days "1e0"                                        OK
+F3 days "0x3"                                        OK
+F3 days "+3"                                         OK
+F3 days "07"                                         OK
+F3 days ""                                           E_DAYS
+F4 save() with full storage                          THROWS QuotaExceededError (uncaught inside the submit handler)
+F3 Excel 3 -> DaysOK=true
+F3 Excel 3.0 -> DaysOK=false
+F3 Excel 1e0 -> DaysOK=false
+F3 Excel 0x3 -> DaysOK=false
+F3 Excel +3 -> DaysOK=false
+F3 Excel 07 -> DaysOK=true
+F3 Excel  -> DaysOK=false

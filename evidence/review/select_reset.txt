@@ -1,0 +1,9 @@
+version=baseline/v1
+chosen book=BK-203, submitted (rejected: days=9)
+result=REJECTED: Pickup period must be a whole number of days from 1 to 7.
+book selected after re-render=BK-201
+
+version=app
+chosen book=BK-203, submitted (rejected: days=9)
+result=REJECTED: Pickup period must be a whole number of days from 1 to 7.
+book selected after re-render=BK-203

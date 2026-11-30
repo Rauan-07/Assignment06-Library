@@ -1,0 +1,26 @@
+{
+  "seedBooks": [
+    { "id": "BK-201", "title": "Data Structures Workbook", "copies": 2 },
+    { "id": "BK-202", "title": "Networks for Beginners", "copies": 1 },
+    { "id": "BK-203", "title": "Discrete Maths Practice Set", "copies": 3 }
+  ],
+  "maxPerStudent": 2,
+  "cases": [
+    { "id": "TC01", "category": "normal", "name": "Aruzhan Tulegenova", "email": "aruzhan@uni.example.edu", "bookId": "BK-201", "days": "3", "expectedStatus": "RESERVED", "expectedCode": "OK", "expectedCopiesLeft": 1 },
+    { "id": "TC02", "category": "normal (normalisation: spaces, case of email and book ID)", "name": "  Timur   Akhmetov ", "email": " Timur@UNI.Example.EDU ", "bookId": " bk-202 ", "days": "7", "expectedStatus": "RESERVED", "expectedCode": "OK", "expectedCopiesLeft": 0 },
+    { "id": "TC03", "category": "boundary (no copies left)", "name": "Dana Serikova", "email": "dana@uni.example.edu", "bookId": "BK-202", "days": "2", "expectedStatus": "REJECTED", "expectedCode": "E_NONE" },
+    { "id": "TC04", "category": "repeated operation (same book, email in other case)", "name": "Aruzhan Tulegenova", "email": "ARUZHAN@uni.example.edu", "bookId": "BK-201", "days": "1", "expectedStatus": "REJECTED", "expectedCode": "E_DUP" },
+    { "id": "TC05", "category": "normal (second book for same student)", "name": "Aruzhan Tulegenova", "email": "aruzhan@uni.example.edu", "bookId": "BK-203", "days": "5", "expectedStatus": "RESERVED", "expectedCode": "OK", "expectedCopiesLeft": 2 },
+    { "id": "TC06", "category": "boundary (limit 2 per student, checked before availability)", "name": "Aruzhan Tulegenova", "email": "aruzhan@uni.example.edu", "bookId": "BK-202", "days": "5", "expectedStatus": "REJECTED", "expectedCode": "E_LIMIT" },
+    { "id": "TC07", "category": "boundary (pickup days = 0)", "name": "Dana Serikova", "email": "dana@uni.example.edu", "bookId": "BK-201", "days": "0", "expectedStatus": "REJECTED", "expectedCode": "E_DAYS" },
+    { "id": "TC08", "category": "boundary (pickup days = 8)", "name": "Dana Serikova", "email": "dana@uni.example.edu", "bookId": "BK-201", "days": "8", "expectedStatus": "REJECTED", "expectedCode": "E_DAYS" },
+    { "id": "TC09", "category": "invalid input (pickup days not a whole number)", "name": "Dana Serikova", "email": "dana@uni.example.edu", "bookId": "BK-201", "days": "2.5", "expectedStatus": "REJECTED", "expectedCode": "E_DAYS" },
+    { "id": "TC10", "category": "boundary (pickup days = 1, last copy)", "name": "Dana Serikova", "email": "dana@uni.example.edu", "bookId": "BK-201", "days": "1", "expectedStatus": "RESERVED", "expectedCode": "OK", "expectedCopiesLeft": 0 },
+    { "id": "TC11", "category": "invalid input (not a campus email domain)", "name": "Ali Nurlanov", "email": "ali@example.com", "bookId": "BK-203", "days": "3", "expectedStatus": "REJECTED", "expectedCode": "E_EMAIL" },
+    { "id": "TC12", "category": "boundary (name length = 40)", "name": "Abcdefghij Abcdefghij Abcdefghij Abcdefg", "email": "long.name@uni.example.edu", "bookId": "BK-203", "days": "4", "expectedStatus": "RESERVED", "expectedCode": "OK", "expectedCopiesLeft": 1 },
+    { "id": "TC13", "category": "boundary (name length = 41)", "name": "Abcdefghij Abcdefghij Abcdefghij Abcdefgh", "email": "too.long@uni.example.edu", "bookId": "BK-203", "days": "4", "expectedStatus": "REJECTED", "expectedCode": "E_NAME" },
+    { "id": "TC14", "category": "invalid input (unknown book)", "name": "Ali Nurlanov", "email": "ali@uni.example.edu", "bookId": "BK-999", "days": "3", "expectedStatus": "REJECTED", "expectedCode": "E_BOOK" },
+    { "id": "TC15", "category": "security (HTML tag in name)", "name": "<b onmouseover=alert(1)>Hi</b>", "email": "x@uni.example.edu", "bookId": "BK-203", "days": "3", "expectedStatus": "REJECTED", "expectedCode": "E_NAME" },
+    { "id": "TC16", "category": "error feedback (all fields empty)", "name": "", "email": "", "bookId": "", "days": "", "expectedStatus": "REJECTED", "expectedCode": "E_NAME" }
+  ]
+}

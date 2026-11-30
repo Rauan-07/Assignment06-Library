@@ -1,0 +1,8 @@
+version=app
+payload=<img/src="x"/onerror=window.__xss=1>@uni.example.edu
+result=RESERVED: Reserved! Copies left: 2. Pick up within 3 days.
+img elements injected into reservation list=0
+onerror payload executed (window.__xss)=0
+list text=Test Student<img/src="x"/onerror=window.__xss=1>@uni.example.eduBK-2033 d
+js errors=[]
+saved code-07-xss-neutralised-v2

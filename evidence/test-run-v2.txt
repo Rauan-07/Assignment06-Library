@@ -1,0 +1,36 @@
+
+> library-reservation@1.0.0 test
+> node --test tests/*.test.js
+
+▶ common suite TC01–TC16 (sequential, shared state)
+  ✔ TC01 normal (0.664541ms)
+  ✔ TC02 normal (normalisation: spaces, case of email and book ID) (0.107791ms)
+  ✔ TC03 boundary (no copies left) (0.066708ms)
+  ✔ TC04 repeated operation (same book, email in other case) (0.057791ms)
+  ✔ TC05 normal (second book for same student) (0.052792ms)
+  ✔ TC06 boundary (limit 2 per student, checked before availability) (0.045875ms)
+  ✔ TC07 boundary (pickup days = 0) (0.04225ms)
+  ✔ TC08 boundary (pickup days = 8) (0.04675ms)
+  ✔ TC09 invalid input (pickup days not a whole number) (0.074ms)
+  ✔ TC10 boundary (pickup days = 1, last copy) (0.088459ms)
+  ✔ TC11 invalid input (not a campus email domain) (0.044417ms)
+  ✔ TC12 boundary (name length = 40) (0.047334ms)
+  ✔ TC13 boundary (name length = 41) (0.478125ms)
+  ✔ TC14 invalid input (unknown book) (0.053209ms)
+  ✔ TC15 security (HTML tag in name) (0.039334ms)
+  ✔ TC16 error feedback (all fields empty) (0.042042ms)
+✔ common suite TC01–TC16 (sequential, shared state) (3.261417ms)
+✔ store: empty storage gives seed catalogue (0.43375ms)
+✔ F2: broken JSON in storage does not throw, catalogue restored (0.4375ms)
+✔ F2: wrong-shaped data is rejected and reserve() still works (0.076875ms)
+✔ F3: pickup days accept digits only (same as the Excel rule) (0.042959ms)
+✔ F4: save() returns false instead of throwing when storage is full (0.083292ms)
+✔ F4: storage that throws on read still gives a usable state (0.063625ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 96.65275

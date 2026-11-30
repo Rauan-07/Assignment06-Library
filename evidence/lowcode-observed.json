@@ -1,0 +1,114 @@
+[
+  {
+    "id": "TC01",
+    "status": "RESERVED",
+    "code": "OK",
+    "copiesLeft": 1,
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC02",
+    "status": "RESERVED",
+    "code": "OK",
+    "copiesLeft": 0,
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC03",
+    "status": "REJECTED",
+    "code": "E_NONE",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC04",
+    "status": "REJECTED",
+    "code": "E_DUP",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC05",
+    "status": "RESERVED",
+    "code": "OK",
+    "copiesLeft": 2,
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC06",
+    "status": "REJECTED",
+    "code": "E_LIMIT",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC07",
+    "status": "REJECTED",
+    "code": "E_DAYS",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC08",
+    "status": "REJECTED",
+    "code": "E_DAYS",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC09",
+    "status": "REJECTED",
+    "code": "E_DAYS",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC10",
+    "status": "RESERVED",
+    "code": "OK",
+    "copiesLeft": 0,
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC11",
+    "status": "REJECTED",
+    "code": "E_EMAIL",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC12",
+    "status": "RESERVED",
+    "code": "OK",
+    "copiesLeft": 1,
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC13",
+    "status": "REJECTED",
+    "code": "E_NAME",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC14",
+    "status": "REJECTED",
+    "code": "E_BOOK",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC15",
+    "status": "REJECTED",
+    "code": "E_NAME",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  },
+  {
+    "id": "TC16",
+    "status": "REJECTED",
+    "code": "E_NAME",
+    "copiesLeft": "",
+    "excelPassFail": "PASS"
+  }
+]

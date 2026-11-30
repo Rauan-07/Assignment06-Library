@@ -1,0 +1,32 @@
+== SAST (grep rules) on src/ and index.html ==
+innerHTML              v1: 2   v2: 1
+outerHTML              v1: 0   v2: 0
+insertAdjacentHTML     v1: 0   v2: 0
+document\.write        v1: 0   v2: 0
+eval\(                 v1: 0   v2: 0
+new Function           v1: 0   v2: 0
+setTimeout\(["']       v1: 0   v2: 0
+javascript:            v1: 0   v2: 0
+
+v1 locations:
+baseline/v1/src/app.js:11:    document.getElementById('bookId').innerHTML = state.books
+baseline/v1/src/app.js:13:    document.getElementById('reservations').innerHTML = state.reservations
+v2 locations:
+app/src/app.js:2:// v2: no innerHTML – every value is put on the page with textContent / DOM nodes (fix F1);
+
+== Secrets scan ==
+lowcode/build_workbook.py:126:rs.protection.sheet = True          # no password: guards formulas against accidental edits only
+
+== SCA ==
+library-reservation@1.0.0 ~/Library/Application Support/Claude/scratch-workspaces/***/***/scratch-2026-11-28-252913/rauan06/app
+`-- (empty)
+
+npm error code ENOLOCK
+npm error audit This command requires an existing lockfile.
+npm error audit Try creating one first with: npm i --package-lock-only
+
+== Excel workbook check (macros / external links) ==
+no vbaProject.bin, no externalLinks, no connections
+
+Node v25.8.1; Excel 16.92; Google Chrome 158.0.8127.88 ; openpyxl 3.1.5
+ProductName:		macOS ProductVersion:		27.0.1 BuildVersion:		26A434 

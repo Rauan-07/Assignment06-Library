@@ -1,0 +1,31 @@
+
+> library-reservation@1.0.0 test
+> node --test tests/*.test.js
+
+▶ common suite (sequential, shared state)
+  ✔ TC01 normal (0.576375ms)
+  ✔ TC02 normal (normalisation: spaces, case of email and book ID) (0.08375ms)
+  ✔ TC03 boundary (no copies left) (0.0615ms)
+  ✔ TC04 repeated operation (same book, email in other case) (0.062333ms)
+  ✔ TC05 normal (second book for same student) (0.060292ms)
+  ✔ TC06 boundary (limit 2 per student, checked before availability) (0.052041ms)
+  ✔ TC07 boundary (pickup days = 0) (0.045375ms)
+  ✔ TC08 boundary (pickup days = 8) (0.047084ms)
+  ✔ TC09 invalid input (pickup days not a whole number) (0.06825ms)
+  ✔ TC10 boundary (pickup days = 1, last copy) (0.077875ms)
+  ✔ TC11 invalid input (not a campus email domain) (0.055167ms)
+  ✔ TC12 boundary (name length = 40) (0.058792ms)
+  ✔ TC13 boundary (name length = 41) (0.0325ms)
+  ✔ TC14 invalid input (unknown book) (0.0395ms)
+  ✔ TC15 security (HTML tag in name) (0.038ms)
+  ✔ TC16 error feedback (all fields empty) (0.032666ms)
+✔ common suite (sequential, shared state) (2.815875ms)
+✔ store: empty storage gives seed catalogue (0.479917ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 89.817708

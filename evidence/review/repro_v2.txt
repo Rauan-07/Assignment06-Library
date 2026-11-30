@@ -1,0 +1,13 @@
+F1 isValidEmail(<img ...>@uni.example.edu)           true
+F2 load("{broken json")                              returns books=[{"id":"BK-201","title":"Data Structures Workbook","copies":2},{"id":"BK-202","title":"Networks for Beginners","copies":1},{"id":"BK-203","title":"Discrete Maths Practice Set","copies":3}] reservations=[]
+   ...then reserve()                                 ok
+F2 load('{"books":7}')                               returns books=[{"id":"BK-201","title":"Data Structures Workbook","copies":2},{"id":"BK-202","title":"Networks for Beginners","copies":1},{"id":"BK-203","title":"Discrete Maths Practice Set","copies":3}] reservations=[]
+   ...then reserve()                                 ok
+F3 days "3"                                          OK
+F3 days "3.0"                                        E_DAYS
+F3 days "1e0"                                        E_DAYS
+F3 days "0x3"                                        E_DAYS
+F3 days "+3"                                         E_DAYS
+F3 days "07"                                         OK
+F3 days ""                                           E_DAYS
+F4 save() with full storage                          returns false

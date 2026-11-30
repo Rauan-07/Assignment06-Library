@@ -1,0 +1,8 @@
+version=baseline/v1
+payload=<img/src="x"/onerror=window.__xss=1>@uni.example.edu
+result=RESERVED: Reserved! Copies left: 2. Pick up within 3 days.
+img elements injected into reservation list=1
+onerror payload executed (window.__xss)=1
+list text=Test Student <@uni.example.edu> — BK-203, 3 days
+js errors=[]
+saved code-06-xss-executes-v1
